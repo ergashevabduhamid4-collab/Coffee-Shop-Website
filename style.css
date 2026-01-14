@@ -1,0 +1,520 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10%;
+    align-items: center;
+    height: 110px;
+    position: fixed;
+    width: 100%;
+    border-bottom: 2px solid burlywood; 
+    
+}
+header ul li{
+    transition: o.5s;
+}
+header ul{
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+    list-style: none;
+    font-size: 20px;
+    transition: 0.5s;
+}
+.logo img{
+    margin-left: -70px;
+}
+/* hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh */
+ul.menu li a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 2px;
+    bottom: 0;
+    background: burlywood;
+    opacity: 0;
+    transition: 0.3s;
+    transform: translateX(0);
+}
+ul.menu li a:hover::after{
+    transform: translateX(-10px);
+    opacity: 1;
+}
+/* hhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh */
+ul li a :hover{
+    color: burlywood;
+}
+ 
+header ul li a{
+    color: white;
+    text-decoration: none;
+    transition: 0.5s;
+}
+section#home{
+    background-image: url(home-img.jpeg);
+    height: 100vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: bottom;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding-left: 5%;    
+}
+
+
+/* about boshlandi! */
+
+section#about{
+    background-color: black;
+    color: white;
+    padding: 30px 0;
+}
+.title h2{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 40px;
+}
+.title span{
+    color: burlywood;
+}
+
+.about-content{
+    display: flex;
+    width: 80%;
+    margin: 30px auto 0 auto;
+}
+
+.about-image{
+    width: 50%;
+}
+.about-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.about-text{
+    width: 50%;
+    background-color: #1f1f2e;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 25px;
+}
+html, body{
+    scroll-behavior: smooth;
+}
+.header-icons{
+    font-size: 23px;
+    color: burlywood
+}
+
+section#menu{
+    background-color: black;
+    color: white;
+    padding-bottom: 30px;
+} 
+.home-main h1{
+    font-size: 70px;
+    color: burlywood;
+    width: 60%;
+    margin-top: 10px;
+}
+.home-main p{
+    font-size: 20px;
+    margin: 10px;
+    width: 75%;
+}
+.home-main button{
+    background-color: burlywood;
+    font-size: 30px;
+    border: none;
+    width: 25%;
+    padding: 5px;
+    color: white;
+    margin-top: 10px;
+    transition: 0.7s;
+}
+.about-text h3{
+    font-size: 25px;
+    text-transform: uppercase;
+    padding: 3%;
+}
+.about-text p{
+    font-size: 20px;
+    margin: 15px;
+}
+.about-text button{
+    margin-left: 2.3%;
+    width: 25%;
+    padding: 2%;
+    font-size: 20px;
+    color: white;
+    background-color: burlywood ;
+    border: none;
+    transition: 0.7s
+}
+
+.menu-cards{
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 0 auto;
+    gap: 15px;
+    margin-top: 20px;
+
+}
+.menu-card{
+    height: 320px;
+    border: 1px solid burlywood;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;  
+    transition: 0.5s;
+
+}
+.menu-card h3{
+    padding: 7px;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+.menu-card h2{
+    padding: 9px;
+    font-size: 25px;
+}
+.menu-card span{
+    text-decoration: line-through;
+    font-size: 15px;
+    color: grey;
+}
+.menu-card button{
+    padding: 10px 35px 10px 35px;
+    color: black;
+    background-color: burlywood;
+    border: none;
+    transition: 0.5s;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+.menu-card img{
+    /* border: 1px solid red; */
+    height: 35%;
+    width: 40%;
+}
+.button-menu:hover{
+    transform: scaleX(1.2);
+    letter-spacing: 3px;
+}
+.button-home:hover{
+     transform: scaleX(0 1.2);
+     letter-spacing: 3px;
+}
+.button-about:hover{
+    transform: scaleX(1.2);
+     letter-spacing: 3px;
+}
+.button-blog:hover{
+     transform: scaleX(1.2);
+     letter-spacing: 3px;
+}
+
+
+.menu-card:hover{
+    background-color: white;
+    color: black;
+}
+section#products{
+    background-color: black;
+    color: white;
+    padding-bottom: 30px;
+}
+.product-cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 80%;
+    margin: 0 auto;
+    gap: 15px;
+    margin-top: 25px;
+}
+.product-card{
+    height: 500px;
+    border: 1px solid dimgray;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;  
+}
+.product-card img{
+    margin-top: 40px;
+}
+
+.stars{
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: burlywood;
+}
+.product-card h2{
+    font-size: 20px;
+    width: 50%;
+    /* border: 2px solid red; */
+    text-align: center;
+    margin: 10px;
+}
+.product-card span{
+    text-decoration: line-through;
+    color: dimgray;
+    font-size: 17px;
+}
+.product-card h3{
+    font-size: 30px;
+    margin-top: 20px;
+}
+.product-card .icons{
+    display: flex;
+    font-size: 25px;
+    justify-content: space-between;
+    width: 40%;
+}
+.product-card .icons a{
+    text-decoration: none;
+    color: white;
+}
+.product-card .icon{
+    border: 1px solid dimgrey;
+    padding: 7px;
+    transition: 0.5s;
+}
+.product-card .icon:hover{
+    background-color: burlywood;
+}
+section#review{
+    background-color: black;
+    color: white;
+    padding-bottom: 30px;
+}
+.review-cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    width: 90%;
+    margin: 27px auto 0 auto;
+}
+.review-card{
+    height: 500px;
+    width: 450px;
+    border: 1px solid dimgray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;  
+}
+.review-card p{
+    font-size: 20px;
+    width: 70%;
+}
+.review-card .quote{
+    margin-top: 25px;
+    height: 50px;
+    width: 70px;
+}.review-card .pic{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    margin-top: 10px;
+}
+.review-card .starss{
+    color: burlywood;
+    font-size: 16px;
+    margin-bottom: 70px;
+}
+section#contact{
+    background-color: black;
+    color: white;
+    padding-bottom: 30px;
+}
+.both{
+    display: flex;
+    width: 80%;
+    margin: 30px auto 0 auto;
+}
+.SignUp{
+    display: flex;
+    justify-content: space-between;
+    background-color: #1f1f2e;
+    flex-direction: column;
+    width: 700px;
+}
+.SignUp .inputbox{
+    width: 90%;
+    display: flex;
+    margin: 0 auto;
+}
+.SignUp .inputbox input{
+    
+    background-color: black;
+    border: dimgrey;
+    height: 50px;
+    font-size: 20px;
+    margin: 0 auto;
+    width: 100%;
+}
+.SignUp h1{
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 20px;
+}
+.SignUp button{
+    width: 35%;
+    margin: 0 auto 50px auto;
+    font-size: 30px;
+    background-color: burlywood;
+    transition: 0.5s;
+    color: white;
+}
+.button-contact:hover{
+     transform: scaleX(1.2);
+     letter-spacing: 3px;
+}
+.SignUp .inputbox i{
+    font-size: 25px;
+
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    padding-top: 13px;
+}
+section#blogs{
+     background-color: black;
+    color: white;
+    padding-bottom: 30px;
+}
+.blog-cards{
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    margin: 27px auto 0 auto;
+}
+.blog-card{
+    height: 520px;
+    width: 32.9%;
+    border: 2px solid dimgrey;
+}
+.blog-card .blog-image{
+    height: 280px;
+    overflow: hidden;
+}
+.blog-card .blog-content{
+    height: 240px;
+}
+.blog-card .blog-image img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.blog-card .blog-content h1{
+    width: 85%;
+    transition: 0.5s;
+    font-size: 30px;
+    margin: 20px auto 0 auto;
+}
+.blog-card .blog-content h2{
+    width: 85%;
+    color: burlywood;
+    font-size: 20px;
+    margin: 20px auto 0 auto;
+}
+.blog-card .blog-content p{
+    width: 85%;
+    font-size: 18px;
+    margin: 15px auto 0 auto;
+    line-height: 25px;
+}
+.blog-card .blog-content .button-blog{
+    font-size: 20px;
+    padding: 7px;
+    width: 150px;
+    margin: 20px 0 0 35px;
+    height: 40px;
+    background-color: burlywood;
+    color: white;
+    transition: 0.5s;
+}
+.blog-card .blog-content .button-blog:hover{
+     transform: scaleX(1.2);
+     letter-spacing: 3px;
+}
+button{
+    border: none;
+    cursor: pointer;
+}
+.blog-card .blog-content h1:hover{
+    color: burlywood;
+}
+.blog-card:hover img{
+    transform: scale(1.15);
+}
+footer{
+    height: 250px;
+    background-color: #14141c;
+}
+.footer-icons{
+    display: flex;
+    font-size: 30px;
+    justify-content: space-between;
+    width: 24%;
+    margin: 0 auto;
+    text-decoration: none;
+}
+.footer-icons a{
+    text-decoration: none;
+    color: white;
+}
+.footer-icon{
+    border: 2px solid dimgray;
+    padding: 8px;
+    border-radius: 50%;
+    margin: 30px auto 0 auto;
+    transition: 0.5s;
+}
+.footer-buttons{
+    display: flex;
+    justify-content: space-between;
+    width: 40%;
+    margin: 30px auto 0 auto;
+    
+}
+.button-footer{
+    padding: 10px;
+    width: 80px;
+    font-size: 20px;
+    background-color: transparent;
+    color: white;
+    border: 2px solid dimgray;
+    transition: 0.5s;
+}
+footer h2{
+    text-align: center;
+    margin-top: 40px;
+    font-weight: 100;
+    color: white;
+}
+footer h2 span{
+    color: burlywood;
+}
+.button-footer:hover{
+    background-color: burlywood;
+}
+.footer-icon:hover{
+    background-color: burlywood;
+}
